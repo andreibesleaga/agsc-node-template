@@ -1,5 +1,5 @@
 # Lints, builds twice, compares the bytes and gives a verdict (agsc ci), with the
-# engine pinned to the commit of its v1.1.1 release.
+# engine pinned to the commit of its v1.1.2 release.
 name: agsc
 
 on:
@@ -18,4 +18,4 @@ jobs:
         with:
           fetch-depth: 0 # the ledger and the content version read the history
           persist-credentials: false
-      - uses: andreibesleaga/agentic-system-core@1ed500eed79c18317dcc70a201c89517d85cc5b2 # v1.1.1
+      - uses: andreibesleaga/agentic-system-core@3bdc561b4394bdd4c97a850ef013b5f7fd305161 # v1.1.2

@@ -15,9 +15,6 @@
     "test": "node --test"
   },
   "dependencies": {
-    "agentic-system-core": "1.1.1"
-  },
-  "overrides": {
-    "@traqula/parser-sparql-1-1": "1.8.0"
+    "agentic-system-core": "1.1.2"
   }
 }

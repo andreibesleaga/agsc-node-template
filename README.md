@@ -2,7 +2,7 @@
 
 A starting point for a knowledge node: you write Markdown notes, the build makes a website for people and files for agents.
 Every passage gets an address and a SHA-256 digest, so a quotation can be checked.
-It runs on Cloudflare Pages (free plan) with the [AgenticSystemCore](https://github.com/andreibesleaga/agentic-system-core) engine 1.1.1.
+It runs on Cloudflare Pages (free plan) with the [AgenticSystemCore](https://github.com/andreibesleaga/agentic-system-core) engine 1.1.2.
 
 You need a GitHub account, a Cloudflare account, and Node.js 22.13 or later if you want to build on your computer.
 
@@ -103,9 +103,6 @@ the text and the digest together.
 - `security.txt` expires 364 days after the latest commit. Commit and deploy at least once a year.
 - The workflow in `.github/workflows/agsc.yml` runs the same check on every push.
 - The engine version is pinned in `package.json` and in the workflow. Change both together.
-- `package.json` also sets `@traqula/parser-sparql-1-1` to 1.8.0 under `overrides`. Engine 1.1.1 asks for 1.4.0,
-  which no longer works with the newer libraries npm installs beside it. Remove the override when you move to an
-  engine release that names 1.8.0 or later itself.
 - Questions and problems: [issues of the engine](https://github.com/andreibesleaga/agentic-system-core/issues).
 
 ## Licences
