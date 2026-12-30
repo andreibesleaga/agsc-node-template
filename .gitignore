@@ -1,0 +1,9 @@
+node_modules/
+www/
+dist/
+.agsc/
+.wrangler/
+.env
+.env.*
+!.env.example
+.DS_Store

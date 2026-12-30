@@ -1,0 +1,17 @@
+{
+  "build": {
+    "out": "www"
+  },
+  "bundle": {
+    "id": "my-knowledge-node",
+    "license_prose": "CC0-1.0",
+    "license_schema": "CC0-1.0",
+    "operator": "human:your-github-name"
+  },
+  "site": {
+    "base": "https://example.com/",
+    "tagline": "A small knowledge node: notes for people, with addresses and digests an agent can cite.",
+    "title": "My Knowledge Node"
+  },
+  "spec_version": "1.1.0"
+}

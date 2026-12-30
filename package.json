@@ -1,0 +1,23 @@
+{
+  "name": "agsc-node-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Starter template for an AgenticSystemCore knowledge node on Cloudflare Pages.",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "agsc build",
+    "check": "agsc ci",
+    "validate": "node node_modules/agentic-system-core/tools/validate-wellknown www/.well-known/knowledge-linkset --level 2",
+    "serve": "npx --yes wrangler@4.177.0 pages dev www",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "agentic-system-core": "1.1.1"
+  },
+  "overrides": {
+    "@traqula/parser-sparql-1-1": "1.8.0"
+  }
+}

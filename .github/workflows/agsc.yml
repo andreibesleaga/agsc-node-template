@@ -1,0 +1,21 @@
+# Lints, builds twice, compares the bytes and gives a verdict (agsc ci), with the
+# engine pinned to the commit of its v1.1.1 release.
+name: agsc
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  agsc:
+    name: agsc ci
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # the ledger and the content version read the history
+          persist-credentials: false
+      - uses: andreibesleaga/agentic-system-core@1ed500eed79c18317dcc70a201c89517d85cc5b2 # v1.1.1
